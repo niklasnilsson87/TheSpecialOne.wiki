@@ -1,4 +1,3 @@
-# Home
 
 * [Post Mortem - Slutrapport](#)
 * [Projekt vision](#)
