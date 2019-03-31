@@ -31,6 +31,7 @@ Spelet kommer att vara ett manager spel där en användare blir tilldelat ett ny
 
 Spelet kommer att vara skrivet i JavaScript jag kommer använda mig utav:
 
-* Node.js / Express - För att få tillgång till en server för inlogg och databas
+* Node.js / Express - För att få tillgång till en server för inlogg och databas.
 * React / React-Native - För att bygga applikationen till en webb / mobil version.
+* Progressive web app - Möjlighet att bygga en mobil app som beter sig som en navtive applikation.
 * Service Worker - för att kunna bygga applikationen offline-first samt för att få notifikationer.
