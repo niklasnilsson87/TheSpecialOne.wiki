@@ -1,7 +1,7 @@
 
 * [Post Mortem - Slutrapport](#)
 * [Projekt Vision](wiki/Projekt-Vision)
-* [Projekt Backlog](wiki/Kravspecifikation)
+* [Kravspecifikation](wiki/Kravspecifikation)
 * [Projekt Plan](#)
 * [Risk Plan](#)
 
