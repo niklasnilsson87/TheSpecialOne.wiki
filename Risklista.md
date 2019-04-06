@@ -1,6 +1,6 @@
 ### Risker 
 
-|RiskID|Risknamn                      |Beskrivning                                    |sannolikhet|Konsekvens|
+|RiskID|Risknamn                      |Beskrivning                                    |Sannolikhet|Konsekvens|
 |------|------------------------------|-----------------------------------------------|-----------|----------|
 |1     |Underskattning av tid         |Tidsaspekten i planeringen kan bli underskattad| Hög       | Allvarlig|
 |2     |Inlärandet av ny teknik       |Problem med att förstå React                   | Hög       | Allvarlig|
