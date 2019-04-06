@@ -3,7 +3,7 @@
 * [Projekt Vision](wiki/Projekt-Vision)
 * [Kravspecifikation](wiki/Kravspecifikation)
 * [Projekt Plan](#)
-* [Risk Plan](#)
+* [Risklista](wiki/Risklista)
 
 # Sprits Backlog
 
