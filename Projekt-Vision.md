@@ -4,10 +4,11 @@
 
 ## Beskrivning
 
-Jag vill bygga en fotbolls simulator som en mobilapplikation. Där en registrerad användare blir manager för ett fotbollslag med spelare att styra över. Tanken är att detta lag ska kunna spela matcher mot en annan användares lag.
+Jag vill bygga en fotbolls simulator främst som en mobilapplikation. Där en registrerad användare blir manager för ett fotbollslag med spelare att styra över. Tanken är att detta lag ska kunna spela matcher mot en annan användares lag.
 
 ## Användar- / Mål-grupper
-Mål gruppen för denna applikation är Män/Kvinnor mellan 15 - 30 år med stort fotbollsintresse som vill leva ut sina fantasier och kunna styra sitt egna lag till framgång.
+
+Huvud mål gruppen för denna applikation är Män/Kvinnor mellan 15 - 30 år med stort fotbollsintresse som vill leva ut sina fantasier och kunna styra sitt egna lag till framgång.
 
 ## Marknad
 Denna applikation ska kunna användas på mobil plattform och därmed kunna laddas ned. Marknaden för dessa spel finns i stor utsträckning så det gäller att nå ut med en simpel och bra idé för att nå den tänkta målgruppen
@@ -32,6 +33,5 @@ Spelet kommer att vara ett manager spel där en användare blir tilldelat ett ny
 Spelet kommer att vara skrivet i JavaScript jag kommer använda mig utav:
 
 * Node.js / Express - För att få tillgång till en server för inlogg och databas.
-* React / React-Native - För att bygga applikationen till en webb / mobil version.
-* Progressive web app - Möjlighet att bygga en mobil app som beter sig som en navtive applikation.
+* React - För att bygga applikationen till en webb & mobil version för att bli en Progressive Web App.
 * Service Worker - för att kunna bygga applikationen offline-first samt för att få notifikationer.
