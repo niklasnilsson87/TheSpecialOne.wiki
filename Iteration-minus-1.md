@@ -6,3 +6,4 @@
 | -1          |Tittar på crash courses med react | 120 min|
 | -1          |Studerar liknade spel             | 40 min |
 | -1          |Skriva visionen                   | 120 min|
+|             |**Summa**                         |**340 / 5.40h**|
