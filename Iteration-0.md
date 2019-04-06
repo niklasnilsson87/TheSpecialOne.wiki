@@ -1,8 +1,8 @@
-| Krav   |  Uppgift          | Status   | Skattad tid (min)| Verklig tid (min)|
-|:-------|:------------------|----------|:----------------:|:----------------:|
-|ej krav |Färdigställa vision|_Påbörjad_|40                |                  |
-|ej krav |Jobba på kravspec. |_Påbörjad_|130               |                  |
-|ej krav |Studera react      |~avklarat~|300               |                  |
-|ej krav |Studera PWA        |~avklarat~|90                |                  |
-|ej krav |Studera redux      |~avklarat~|120               |                  |
-|        |                   |Summa     |680               |                  |
+| Krav       |  Uppgift          | Status   | Skattad tid (min)    | Verklig tid (min)    |
+|:-----------|:------------------|--------- |:--------------------:|:--------------------:|
+|Projektkrav |Färdigställa vision|Klart     |40                    | 20                   |
+|Projektkrav |Jobba på kravspec. |Klart     |130                   | 130                  |
+|Projektkrav |Studera PWA        |Klart     |90                    | 40                   |
+|Projektkrav |Studera React      |_Påbörjad_|500                   | 340                  |
+|Projektkrav |Studera Redux      |_Påbörjad_|120                   | 90                   |
+|            |                   |**Summa** |**880 / 14.40 timmar**|**620 / 10.20 timmar**|
