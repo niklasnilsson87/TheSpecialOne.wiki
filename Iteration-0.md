@@ -7,9 +7,10 @@
 |Projektkrav |Studera PWA        |Klart     |90                    | 40                   |
 |Projektkrav |Studera React      |_Påbörjad_|500                   | 340                  |
 |Projektkrav |Studera Redux      |_Påbörjad_|120                   | 90                   |
-|            |                   |**Summa** |**880 / 14.40 timmar**|**620 / 10.20 timmar**|
+|Projektkrav |Påbörja Risklista  |_Påbörjad_|60                    | 30                   |
+|            |                   |**Summa** |**940 / 15.40 timmar**|**650 / 10.50 timmar**|
 |            |                   |Tid får föregående iteration |   |**5.40 timmar**       |
-|            |                   |**Total tid Projekt**        |   |**16.00 timmar**      |
+|            |                   |**Total tid Projekt**        |   |**16.30 timmar**      |
 
 ***
 
