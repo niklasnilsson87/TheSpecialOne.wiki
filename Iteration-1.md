@@ -12,5 +12,5 @@
 |Funktionell krav|Sätta upp Frontend utvecklingsmiljö|Ej Påbörjad|60                    |                      |
 |Funktionell krav|Skapa enkla nav sidor              |Ej Påbörjad|280                   |                      |
 |                |                                   |**Summa** |**1020 / 17.00 timmar**|                      |
-|                |                                   |Tid får föregående iteration |    |**620 / 10.20 timmar**|
-|                |                                   |**Total tid Projekt**        |    |**16.00 timmar**      |
+|                |                                   |Tid får föregående iteration |    |**620 / 10.50 timmar**|
+|                |                                   |**Total tid Projekt**        |    |**16.30 timmar**      |
