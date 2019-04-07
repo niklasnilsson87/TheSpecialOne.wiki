@@ -14,6 +14,6 @@
 ***
 
 ### Analys av föregående iteration
-Det har varit mycket studerande av tekniker och framförallt när det gäller React och Redux så har det sprungit iväg en del tid. Men det var skönt att bryta ner sina krav i kravspecifikationen så man fick en tydligare bild av vad som krävs utav applikationen.
+Det har varit mycket studerande av tekniker och framförallt när det gäller React och Redux så har det sprungit iväg en del tid. Men detta känner jag kommer gynna mig i framtiden när det gäller implementationen. Strukturera upp wikin och skriva visionen tog lite för lång tid också men nu när jag har själva skalet så kommer förhoppningsvis detta också att gå snabbare i fortsatta iterationer.
 
 ***
