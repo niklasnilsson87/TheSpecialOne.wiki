@@ -8,7 +8,7 @@
 |Projektkrav     |Utforma testplan                   |Ej Påbörjad|180                   |                      |
 |Projektkrav     |Arbete med dokumentation           |Ej Påbörjad|60                    |                      |
 |Funktionell krav|Sätta upp Backend utvecklingsmiljö |_Påbörjad_ |200                   |     92               |
-|Funktionell krav|Få kontakt via MongoAtlas databas  |Ej Påbörjad|60                    |                      |
+|Funktionell krav|Få kontakt via MongoAtlas databas  |Ej Påbörjad|60                    |     20               |
 |Funktionell krav|Sätta upp Frontend utvecklingsmiljö|Ej Påbörjad|60                    |                      |
 |Funktionell krav|Skapa enkla nav sidor              |Ej Påbörjad|280                   |                      |
 |                |                                   |**Summa** |**1020 / 17.00 timmar**|                      |
