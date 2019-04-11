@@ -13,4 +13,4 @@
 |Funktionell krav|Skapa enkla nav sidor              |Ej Påbörjad|280                   |    230               |
 |                |                                   |**Summa** |**1020 / 17.00 timmar**|**457 / 7.37 timmar** |
 |                |                                   |Tid får föregående iteration |    |**620 / 10.50 timmar**|
-|                |                                   |**Total tid Projekt**        |    |**18.27 timmar**      |
+|                |                                   |**Total tid Projekt**        |    |**24.07 timmar**      |
