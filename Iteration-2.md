@@ -1,5 +1,5 @@
 ### Analys av föregående iteration
-Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas och fyllas på denna vecka. Kommer att fortsätta att jobba kontinuerligt med test specifikationen och komma på flera tester som gör att jag lättare kan implementera detta i kod och i de manuella testerna. Enkla nav sidor är klara och behöver det behöver utvecklas flera i denna iteration.
+Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas och fyllas på denna vecka. Kommer att fortsätta att jobba kontinuerligt med test specifikationen och komma på flera tester som gör att jag lättare kan implementera detta i kod och i de manuella testerna. Enkla nav sidor är klara och det behöver utvecklas flera i denna iteration.
 
 | Krav           |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
