@@ -1,0 +1,74 @@
+## Test Plan
+
+### Info
+* Automatiska enhetstester för att testa funktionaliteten i funktionerna jag använder mig utav.
+* Manuella tester där jag kommer att skriva testfall kontra det förväntade utfallet.
+* Användartester där jag kommer att låta en annan person testköra min applikation där jag sitter bredvid och antecknar synpunkter, vad använder tycker om gränssnittet och vad som kan gå fel i applikationen.
+
+### Verktyg
+* Mocha - Ramverk för testning
+* Chai - exekvering av tester
+* Sinon.js - Mock för testning
+
+## Testfall som kommer att testas med enhetstester
+
+### 1. Testfall Autentisering
+1.1 **Testfall M.1 Registrering**
+   * Testa om det går att registrera en användare.
+   * Testa så att det inte går att registrera en användare med tomma fält.
+   * Testa att vi får tillbaka en respons med 200 status
+   * Testa så att vi inte kan registrera oss med samma användarnamn som redan finns i databasen.
+   * Testa att lösenordet blir hashat innan det sparas upp i databasen.  
+
+1.2 **Testfall M.1 Login**
+   * Testa om vi hittar en användare.
+   * Testa ifall lösenorden stämmer överens.
+   * Testa ifall användaren får en token.
+
+1.3 **Testfall M.1 Logout**
+   * Testa så att inloggningen försvinner.
+***
+### 2. Testfall Tillgång till lag
+2.1 **Testfall M.2 Laget**
+   * Testa ifall laget är knutet till användaren.
+   * Testa ifall laget skickas som json.
+   * Testa ifall genereringen av spelare fungerar.
+***
+### 3. Testfall Laget sparas i MongoAtlas
+3.1 Testfall M.7 Databaslagring
+   * Testa om data sparas i MongoAtlas.
+   * Testa om data kan hämtas från MongoAtlas
+***
+## Testfall som kommer att testas med manuella tester
+De manuella testerna kommer att fokusera på användargränssnittet, navigeringen och privata routes.
+
+### 1. Testfall Registrering M.1  
+
+Förutsättning: Användaren är inte registrerad på sidan. 
+
+**Test steg**
+* Startar när man hamnar på landningssidan
+* Användaren klickar på knappen registrera
+* Användaren skriver in sina uppgifter i varje fält
+* Användaren klickar på knappen submit team
+
+**Förväntat**
+* Systemet visar landningssidan där man kan välja att logga in eller registrera
+* Systemet omdirigerar användaren till en registreringssida
+* Systemet visar registrerings sidan med inputfält som måste fyllas i
+* Systemet validerar inputfälten och skapar en ny användaren och nytt lag
+* Systemet omdirigerar användaren till landningssidan för inlogg
+***
+### 2. Testfall Inlogg M.1
+
+Förutsättning: Användaren är registrerad på sidan med användarnamn: nikke@gmail.com, lösenord: 123456
+
+**Test steg**
+* Startar när användaren startar applikationen
+* Användaren skriver in "nikke@gmail.com" i användarnamn och "123456" i lösenords fälten
+* Användaren klickar på login knappen
+
+**Förväntat**
+* Systemet visar landningssidan där man kan välja att logga in eller registrera
+* Systemet validerar inloggningsuppgifterna
+* Systemet hittar uppgifterna och omdirigerar till startsidan för laget
