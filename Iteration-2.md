@@ -3,7 +3,7 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 
 | Krav           |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
-|Projektkrav     |Handledarmöte                        |Klart      |60                     |                      |
+|Projektkrav     |Handledarmöte                        |Ej Påbörjad|60                     |                      |
 |Funktionell Krav|Nav sidor för registrering och inlogg|Ej Påbörjad|120                    |                      |
 |Funktionell Krav|Få registrering att fungera          |Ej Påbörjad|180                    |                      |
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
