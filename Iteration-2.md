@@ -5,13 +5,13 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     |Handledarmöte                        |Klart      |60                     |       53             |
 |Funktionell Krav|Nav sidor för registrering och inlogg|Klart      |120                    |       38             |
-|Funktionell Krav|Få registrering att fungera          |Ej Påbörjad|180                    |                      |
+|Funktionell Krav|Få registrering att fungera          |klart      |180                    |       376            |
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
-|Funktionell Krav|Autentisering i form av session      |Ej Påbörjad|180                    |                      |
+|Funktionell Krav|Autentisering i form av session      |Ej Påbörjad|180                    |       --             |
 |Funktionell Krav|Skapa spelare med mongoose Schema    |Ej Påbörjad|120                    |                      |
 |Projektkrav     |Testplan, skriva fler manuella tester|Ej Påbörjad|80                     |                      |
 |Projektkrav     |implementera automatiska tester      |Ej Påbörjad|200                    |                      |
-|Projektkrav     |Arbete med dokumentation             |Ej Påbörjad|120                    |                      |
+|Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |        10            |
 |                |                                     |**Summa**  |**1240 / 20.40 timmar**|**                 ** |
 |                |                                     |Tid får föregående iteration |     |**695/ 11.35 timmar** |
 |                |                                     |**Total tid Projekt**        |     |**35.42 timmar**      |
