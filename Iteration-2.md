@@ -10,8 +10,8 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |Funktionell Krav|Autentisering i form av session      |Ej Påbörjad|180                    |       --             |
 |Funktionell Krav|Skapa spelare med mongoose Schema    |_Påbörjad_ |120                    |       23             |
 |Projektkrav     |Testplan, skriva fler manuella tester|Ej Påbörjad|80                     |                      |
-|Projektkrav     |implementera automatiska tester      |Ej Påbörjad|200                    |                      |
-|Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |        15            |
+|Projektkrav     |implementera automatiska tester      |Klart      |200                    |       141            |
+|Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |       49             |
 |                |                                     |**Summa**  |**1240 / 20.40 timmar**|**                 ** |
 |                |                                     |Tid får föregående iteration |     |**695/ 11.35 timmar** |
 |                |                                     |**Total tid Projekt**        |     |**35.42 timmar**      |
