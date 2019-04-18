@@ -8,7 +8,7 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |Funktionell Krav|Få registrering att fungera          |klart      |180                    |       396            |
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
 |Funktionell Krav|Autentisering i form av session      |Ej Påbörjad|180                    |       --             |
-|Funktionell Krav|Skapa spelare med mongoose Schema    |_Påbörjad_ |120                    |       23             |
+|Funktionell Krav|Skapa spelare med mongoose Schema    |_Påbörjad_ |120                    |       58             |
 |Projektkrav     |Testplan, skriva fler manuella tester|Ej Påbörjad|80                     |                      |
 |Projektkrav     |implementera automatiska tester      |Klart      |200                    |       141            |
 |Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |       49             |
