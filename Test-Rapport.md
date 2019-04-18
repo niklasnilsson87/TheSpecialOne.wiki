@@ -10,6 +10,6 @@
 * Förbättra meddelande som skickas till klienten
 
 ## Analys
-Systemet är i god form och skickar felmeddelande som det ska även om det kanske finns förbättringar.  
+Systemet är i god form och skickar felmeddelande som det ska även om det kan finnas förbättringar.
 Systemet tar hand om de delar där användaren skickar fel indata eller inget indata.
 Respons status kan vara diskuterbart om man ska skicka 400 eller en annan statuskod för felhantering.
