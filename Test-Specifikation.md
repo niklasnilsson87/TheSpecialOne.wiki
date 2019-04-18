@@ -6,6 +6,7 @@
 * Användartester där jag kommer att låta en annan person testköra min applikation där jag sitter bredvid och antecknar synpunkter, vad använder tycker om gränssnittet och vad som kan gå fel i applikationen.
 
 ### Verktyg
+* Supertest - används för anrop
 * Mocha - Ramverk för testning
 * Chai - exekvering av tester
 * Sinon.js - Mock för testning
@@ -21,9 +22,12 @@
    * Testa att lösenordet blir hashat innan det sparas upp i databasen.  
 
 1.2 **Testfall M.1 Login**
-   * Testa om vi hittar en användare.
-   * Testa ifall lösenorden stämmer överens.
-   * Testa ifall användaren får en token.
+   * Testa om response status är 200 om login lyckas.
+   * Testa om response status är 400 om login misslyckas.
+   * Testa om response skickar felmeddelande "User does not exist" om ingen användare hittas i DB.
+   * Testa om response skickar felmeddelande "Please enter all fields" om inte användarnamn eller lösen skickas.
+   * Testa om response skickar felmeddelande "Invalid credentials" om lösenordet inte matchar med det i DB.
+   * Testa om response skickar objekt tillbaka med id, namn, email och lagnamn till klienten.
 
 1.3 **Testfall M.1 Logout**
    * Testa så att inloggningen försvinner.
