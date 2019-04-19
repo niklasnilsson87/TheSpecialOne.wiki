@@ -4,11 +4,11 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 | Krav           |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     |Handledarmöte                        |Klart      |60                     |       53             |
-|Funktionell Krav|Nav sidor för registrering och inlogg|Klart      |120                    |       98             |
-|Funktionell Krav|Få registrering att fungera          |klart      |180                    |       396            |
+|Funktionell Krav|Nav sidor för registrering och inlogg|Klart      |120                    |       175            |
+|Funktionell Krav|Få registrering att fungera          |Klart      |180                    |       396            |
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
-|Funktionell Krav|Autentisering i form av session      |Ej Påbörjad|180                    |       --             |
-|Funktionell Krav|Skapa spelare med mongoose Schema    |_Påbörjad_ |120                    |       58             |
+|Funktionell Krav|~~Autentisering i form av session~~  |Ej Påbörjad|180                    |       --             |
+|Funktionell Krav|Skapa spelare med mongoose Schema    |Klar       |120                    |       58             |
 |Projektkrav     |Testplan, skriva fler manuella tester|Ej Påbörjad|80                     |                      |
 |Projektkrav     |implementera automatiska tester      |Klart      |200                    |       141            |
 |Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |       49             |
