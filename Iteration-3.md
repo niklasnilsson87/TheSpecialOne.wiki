@@ -1,5 +1,5 @@
 ### Analys av föregående iteration
-Implementerat Registrering och Inlogg/utlogg i form utav json webtokens som gör det smidigt att veta om en användare är inloggad och registrerad. Implementerat Private Routes som bara kan nås om man är inloggad. Vad det gäller säkerheten så har jag inte varit lika noga och den följer med till denna iteration för analys till denna vecka. Autentisering i form av session blev struken från förra iterationen för att jag använde mig utav webtokens istället. Tester är gjorda för krav M.1 Inlogg som återfinns i [Test Rapport](wiki/Test-Rapport)
+Implementerat Registrering och Inlogg/utlogg i form utav json webtokens som gör det smidigt att veta om en användare är inloggad och registrerad. Implementerat Private Routes som bara kan nås om man är inloggad. Vad det gäller säkerheten så har jag inte varit lika noga och den följer med till denna iteration för analys till denna vecka. Autentisering i form av session blev struken från förra iterationen för att jag använde mig utav webtokens istället. Tester är gjorda för krav M.1 Inlogg som återfinns i [Test Rapport](Test-Rapport)
 
 | Krav           |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
