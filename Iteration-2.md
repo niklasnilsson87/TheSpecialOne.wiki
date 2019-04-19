@@ -9,7 +9,7 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
 |Funktionell Krav|~~Autentisering i form av session~~  |Ej Påbörjad|180                    |       --             |
 |Funktionell Krav|Skapa spelare med mongoose Schema    |Klar       |120                    |       58             |
-|Projektkrav     |Testplan, skriva fler manuella tester|Ej Påbörjad|80                     |                      |
+|Projektkrav     |Testplan, skriva fler manuella tester|_Påbörjad_ |80                     |       20             |
 |Projektkrav     |implementera automatiska tester      |Klart      |200                    |       141            |
 |Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |       49             |
 |                |                                     |**Summa**  |**1240 / 20.40 timmar**|**                 ** |
