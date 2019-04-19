@@ -11,7 +11,7 @@
 |Projektkrav     |Exekvera manuella tester om möjligt  |Ej Påbörjad|180                    |                      |
 |Projektkrav     |Utöka testplan                       |Ej Påbörjad|100                    |                      |
 |Projektkrav     |implementera fler automatiska tester |Ej Påbörjad|140                    |                      |
-|Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |                      |
+|Projektkrav     |Arbete med dokumentation             |Ej Påbörjad|120                    |                      |
 |                |                                     |**Summa**  |**1220 / 20.20 timmar**|**                 ** |
 |                |                                     |Tid får föregående iteration |     |**695/ 11.35 timmar** |
 |                |                                     |**Total tid Projekt**        |     |**35.42 timmar**      |
