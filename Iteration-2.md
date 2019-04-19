@@ -12,6 +12,6 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |Projektkrav     |Testplan, skriva fler manuella tester|_Påbörjad_ |80                     |       20             |
 |Projektkrav     |implementera automatiska tester      |Klart      |200                    |       141            |
 |Projektkrav     |Arbete med dokumentation             |_Påbörjad_ |120                    |       91             |
-|                |                                     |**Summa**  |**1240 / 20.40 timmar**|**934 /15.34 timmar** |
-|                |                                     |Tid får föregående iteration |     |**695/ 11.35 timmar** |
-|                |                                     |**Total tid Projekt**        |     |**51.16 timmar**      |
+|                |                                     |**Summa**  |**1240 / 20.40 timmar**|**934 /15.34 Timmar** |
+|                |                                     |Tid får föregående iteration |     |**695/ 11.35 Timmar** |
+|                |                                     |**Total tid Projekt**        |     |**51.16 Timmar**      |
