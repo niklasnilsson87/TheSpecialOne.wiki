@@ -26,6 +26,7 @@ Prioritetsskala : Mycket låg, Låg, Medel, Hög
 |:--:|:---------------------------------------------------------|:---:|:--------:|:----------|:---------:|
 |8   |Användaren ska kunna träna sina spelares egenskaper.      |  S  |    Hög   |Ej påbörjad| Ej testad |
 |9   |Användaren ska ha en egen profilsida.                     |  S  |    Hög   |Ej påbörjad| Ej testad |
+|9   |Applikationens profilsida ska innehålla info som är redigerbar för användaren|  S  |    Hög   |Ej påbörjad| Ej testad |
 |10  |Användaren ska kunna redigera sin profilsida.             |  S  |    Medel |Ej påbörjad| Ej testad |
 |11  |Spelarna ska ha en unik genererad avatar.                 |  S  |    Medel |Ej påbörjad| Ej testad |
 |12  |Applikationen ska generera en tabell efter poängsystem.   |  S  |    Låg   |Ej påbörjad| Ej testad |
