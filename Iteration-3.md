@@ -6,7 +6,7 @@ Implementerat Registrering och Inlogg/utlogg i form utav json webtokens som gör
 |Projektkrav     | -   |Handledarmöte                        |Klart      |60                     |        60            |
 |Funktionell Krav| 9M  |Utöka alla navsidor som är planerat  |Klart      |80                     |        46            |
 |Funktionell Krav| 2M  |CSS för spelarpresentation           |Klart      |180                    |        126           |
-|Funktionell Krav|     |Utöka Home sidan med innehåll        |Ej Påbörjad|120                    |                      |
+|Funktionell Krav| 8M  |Utöka Home sidan med innehåll        |Ej Påbörjad|120                    |                      |
 |Funktionell Krav| 12S |Utöka Manager sidan med innehåll     |_Påbörjad_ |120                    |        195           |
 |Projektkrav     | -   |Säkerheten i applikationen           |Ej Påbörjad|120                    |                      |
 |Projektkrav     | -   |Exekvera manuella tester om möjligt  |Ej Påbörjad|180                    |                      |
