@@ -12,7 +12,7 @@ Implementerat Registrering och Inlogg/utlogg i form utav json webtokens som gör
 |Projektkrav     | -   |Exekvera manuella tester om möjligt  |Ej Påbörjad|180                    |                      |
 |Projektkrav     | -   |Utöka testplan                       |Ej Påbörjad|100                    |                      |
 |Projektkrav     |-|implementera fler automatiska tester |Ej Påbörjad|140                    |                      |
-|Projektkrav     |-|Arbete med dokumentation             |_Påbörjad_ |120                    |        5             |
+|Projektkrav     |-|Arbete med dokumentation             |_Påbörjad_ |120                    |        26            |
 |                ||                                     |**Summa**  |**1220 / 20.20 timmar**|**                 ** |
 |                ||                                     |Tid får föregående iteration |     |**934 /15.34 Timmar** |
 |                ||                                     |**Total tid Projekt**        |     |**51.16 Timmar**      |
