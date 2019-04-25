@@ -3,11 +3,11 @@ Implementerat Registrering och Inlogg/utlogg i form utav json webtokens som gör
 
 | Krav           |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|:------------------------------------|-----------|:---------------------:|:--------------------:|
-|Projektkrav     |Handledarmöte                        |Ej Påbörjad|60                     |                      |
-|Funktionell Krav|Utöka alla navsidor som är planerat  |Klart      |80                     |         46           |
-|Funktionell Krav|CSS för spelarpresentation           |Ej Påbörjad|180                    |                      |
+|Projektkrav     |Handledarmöte                        |Klart      |60                     |        60            |
+|Funktionell Krav|Utöka alla navsidor som är planerat  |Klart      |80                     |        46            |
+|Funktionell Krav|CSS för spelarpresentation           |Klart      |180                    |        126           |
 |Funktionell Krav|Utöka Home sidan med innehåll        |Ej Påbörjad|120                    |                      |
-|Funktionell Krav|Utöka Manager sidan med innehåll     |_Påbörjad_ |120                    |        180           |
+|Funktionell Krav|Utöka Manager sidan med innehåll     |_Påbörjad_ |120                    |        195           |
 |Funktionell Krav|Säkerheten i applikationen           |Ej Påbörjad|120                    |                      |
 |Projektkrav     |Exekvera manuella tester om möjligt  |Ej Påbörjad|180                    |                      |
 |Projektkrav     |Utöka testplan                       |Ej Påbörjad|100                    |                      |
