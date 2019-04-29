@@ -12,7 +12,7 @@
 * [Iteration 1](wiki/Iteration-1)
 * [Iteration 2](wiki/Iteration-2)
 * [Iteration 3](wiki/Iteration-3)
-* [Iteration 3](wiki/Iteration-4)
+* [Iteration 4](wiki/Iteration-4)
 
 # Testning
 
