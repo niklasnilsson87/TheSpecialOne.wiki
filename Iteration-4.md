@@ -5,7 +5,7 @@ Denna vecka har tyvärr livet kommit emellan väldigt mycket och hindrat mig att
 | Krav            |ID |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:----------------|---|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav      |-|Handledarmöte                          |Klart      |  60                   |        55            |
-|Projektkrav      |-|Kravspec uppdatering, länka ihop krav med uppgift|_Påbörjad_|  50          |                      |
+|Projektkrav      |-|Kravspec uppdatering, länka ihop krav med uppgift|Klart|  50               |        40            |
 |Projektkrav      |-|Arbete med dokumentation av iterationer  |Ej Påbörjad|   40                |                      |
 |Funktionellt krav|M.8|Fyll i Home sidan med välkomsttext, länkar och regler |Ej Påbörjad| 200  |                      |
 |Funktionellt krav|M.8|CSS på Home sidan                    |Ej Påbörjad|    90                 |                      |
