@@ -13,6 +13,6 @@ Denna vecka har tyvärr livet kommit emellan väldigt mycket och hindrat mig att
 |Funktionellt krav|M.3|Se över hur man ska implementera matcher |Ej Påbörjad|    320         |                         |
 |Projektkrav      |-|Skapa fler enhetstester på serversidan mot de routes som finns|Ej Påbörjad| 260 |                 |
 |Projektkrav      |-|Uppdatera testplanen och fyll i testrapport|Ej Påbörjad| 120 |                |  
-|                 ||                                     |**Summa**  |**1200 / 20 timmar   **|**                     **|
+|                 ||                                     |**Summa**  |**1200 / 20 timmar**   |**                     **|
 |                 ||                                     |Tid får föregående iteration |     |**693/ 11.53 timmar** |
 |                 ||                                     |**Total tid Projekt**        |     |**63.09 Timmar**      |
