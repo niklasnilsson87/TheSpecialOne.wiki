@@ -15,11 +15,12 @@
 
 ### 1. Testfall Autentisering
 1.1 **Testfall M.1 Registrering**
-   * Testa om det går att registrera en användare.
-   * Testa så att det inte går att registrera en användare med tomma fält.
-   * Testa att vi får tillbaka en respons med 200 status
-   * Testa så att vi inte kan registrera oss med samma användarnamn som redan finns i databasen.
-   * Testa att lösenordet blir hashat innan det sparas upp i databasen.  
+   * Testa om response status är 200.
+   * Testa om response är ett objekt med namn, email, lagnamn, beskrivning, fav-lag och fav-spelare.
+   * Testa om response skickar felmeddelande "Please enter all fields" om något eller alla fält är tomma.
+   * Testa om response skickar felmeddelande "User already exist" om användarens email redan finns i databasen.
+   * Testa att lösenordet blir hashat innan det sparas upp i databasen.
+   * Testa om användaren får en token.
 
 1.2 **Testfall M.1 Login**
    * Testa om response status är 200 om login lyckas.
