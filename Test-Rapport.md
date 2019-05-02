@@ -2,7 +2,7 @@
 
 * Testfall 1.2 M.1 Login
 
-![alt-text](https://raw.githubusercontent.com/1dv430/nn222ia-project/master/document/testImg/testning18-4Login.PNG?token=AJ6AA4V2CLHT7NQSJEM6MES4YF3EA "Logo Title Text 1")
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testning18-4Login.PNG "Logo Title Text 1")
 
 ### förbättringspunkter
 
