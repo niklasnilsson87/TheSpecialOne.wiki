@@ -2,7 +2,7 @@
 
 * Testfall 1.2 M.1 Login
 
-![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testning18-4Login.PNG "Logo Title Text 1")
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testning18-4Login.PNG "Test Login")
 
 ### förbättringspunkter
 
@@ -13,3 +13,16 @@
 Systemet är i god form och skickar felmeddelande som det ska även om det kan finnas förbättringar.
 Systemet tar hand om de delar där användaren skickar fel indata eller inget indata.
 Respons status kan vara diskuterbart om man ska skicka 400 eller en annan statuskod för felhantering.
+
+## Enhetstestning på servern 2/5 -19
+
+* Testfall 1.1 M.1 Registrering
+
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testning2-5Registrering.PNG "Test Registrering")
+
+### Förbättringspunkter
+
+* Bättre validering utav inkommande data
+
+## Analys
+Systemet fungerar bra och skickar felmeddelanden som den ska till klienten. Valideringen kan förbättras genom en annan typ av validator som senare kan användas på klient-sidan. Fick bättre struktur på koden genom denna testning eftersom jag fick bryta ut flera funktioner för att kunna testa dessa.
