@@ -6,12 +6,12 @@ Veckan har gått väldigt bra och applikationen börjar kännas på gång. Det m
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |        60            |
 |Funktionell Krav| S.10|Träna spelarnas egenskaper           |Klart      |340                    |        671           |
-|Funktionell Krav| S.11|Användaren ska ha en egen profilsida |Ej Påbörjad|200                    |                      |
-|Funktionell Krav| C.16|Användaren ska kunna skicka meddelande till andra användare|Ej Påbörjad|180|                    |
+|Funktionell Krav| S.11|Användaren ska ha en egen profilsida |Klart      |200                    |        240           |
+|Funktionell Krav| C.16|Användaren ska kunna skicka meddelande till andra användare|Klart|180|            144           |
 |Funktionell Krav| C.16|Användaren Ska bara kunna spela match en gång på visst antal timmar|Ej Påbörjad|120|            |
-|Projektkrav     | --  |Säkerheten i applikationen           |Ej Påbörjad|180                    |                      |
+|Projektkrav     | --  |Säkerheten i applikationen           |_Påbörjad_ |180                    |        63            |
 |Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|140                    |                      |
-|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_|40                      |         4            |
+|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         4            |
 |                ||                                     |**Summa**  |**1260/ 21 timmar**         |**                  **|
 |                ||                                     |Tid får föregående iteration |     |**1096 / 18.14 timmar** |
 |                ||                                     |**Total tid Projekt**        |     |**81.23 Timmar**      |
