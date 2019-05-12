@@ -13,4 +13,4 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 |Projektkrav     | --  |Arbete med dokumentation             |Ej Påbörjad|40                     |                      |
 |                ||                                     |**Summa**  |**1200/ 20 timmar**         |                      |
 |                ||                                     |Tid får föregående iteration |     |**1329/ 22.09 timmar**|
-|                ||                                     |**Total tid Projekt**        |     |**103.32 Timmar**      |
+|                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**      |
