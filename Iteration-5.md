@@ -8,10 +8,10 @@ Veckan har gått väldigt bra och applikationen börjar kännas på gång. Det m
 |Funktionell Krav| S.10|Träna spelarnas egenskaper           |Klart      |340                    |        671           |
 |Funktionell Krav| S.11|Användaren ska ha en egen profilsida |Klart      |200                    |        240           |
 |Funktionell Krav| C.16|Användaren ska kunna skicka meddelande till andra användare|Klart|180|            144           |
-|Funktionell Krav| C.16|Användaren ska bara kunna spela match en gång på visst antal timmar|Klart|120|     151          |
+|Funktionell Krav| C.16|Användaren ska bara kunna spela match en gång på visst antal timmar|Klart|120|    151          |
 |Projektkrav     | --  |Säkerheten i applikationen           |Klart      |180                    |        63            |
 |Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|140                    |        -             |
-|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         4            |
-|                ||                                     |**Summa**  |**1260/ 21 timmar**         |**1329/ 22.09 timmar**|
+|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         20           |
+|                ||                                     |**Summa**  |**1260/ 21 timmar**         |**1329/ 22.29 timmar**|
 |                ||                                     |Tid får föregående iteration |     |**1096 / 18.14 timmar** |
-|                ||                                     |**Total tid Projekt**        |     |**81.23 Timmar**      |
+|                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**      |
