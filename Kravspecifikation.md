@@ -32,21 +32,21 @@ Prioritetsskala : Mycket låg, Låg, Medel, Hög
 |13  |Användaren ska kunna redigera sin profilsida.             |  S  |    Medel |Ej påbörjad| Ej testad |
 |14  |Spelarna ska ha en unik genererad avatar.                 |  S  |    Medel |Ej påbörjad| Ej testad |
 |15  |Applikationen ska generera en tabell efter poängsystem.   |  S  |    Låg   |Ej påbörjad| Ej testad |
+|16  |Applikationen ska använda sig utav en spelmotor.          |  W  |Mycket Låg|Ej påbörjad| Ej testad |
 
 ## Could
 
 | ID |  Beskrivning                                               | Typ | Prioritet| status    | Test      |
 |:--:|:-----------------------------------------------------------|:---:|:---------|:----------|:---------:|
-|16  |Användaren ska kunna skicka meddelande till andra användare.|  C  |   Låg    |Ej påbörjad| Ej testad |
-|17  |Användaren ska kunna ställa upp sina spelare på en spelplan.|  C  |Mycket Låg|Ej påbörjad| Ej testad |
+|17  |Användaren ska kunna skicka meddelande till andra användare.|  C  |   Låg    |Ej påbörjad| Ej testad |
+|18  |Användaren ska kunna ställa upp sina spelare på en spelplan.|  C  |Mycket Låg|Ej påbörjad| Ej testad |
 
 ## Would
 
 | ID |  Beskrivning                                             | Typ | Prioritet| status    | Test      |
 |:--:|:---------------------------------------------------------|:---:|:---------|:----------|:---------:|
-|18  |Användarens lag ska ha en egen fanklubb med medlemmar.    |  W  |Mycket Låg|Ej påbörjad| Ej testad |
-|19  |Användaren ska kunna köpa och sälja spelare.              |  W  |Mycket Låg|Ej påbörjad| Ej testad |
-|20  |Användaren ska få tillgång till egen ekonomi.             |  W  |Mycket Låg|Ej påbörjad| Ej testad |
-|21  |Applikationen ska ha ett forum.                           |  W  |Mycket Låg|Ej påbörjad| Ej testad |
-|22  |Applikationen ska ha ett seriesystem.                     |  W  |Mycket Låg|Ej påbörjad| Ej testad |
-|23  |Applikationen ska använda sig utav en spelmotor.          |  W  |Mycket Låg|Ej påbörjad| Ej testad |
+|19  |Användarens lag ska ha en egen fanklubb med medlemmar.    |  W  |Mycket Låg|Ej påbörjad| Ej testad |
+|20  |Användaren ska kunna köpa och sälja spelare.              |  W  |Mycket Låg|Ej påbörjad| Ej testad |
+|21  |Användaren ska få tillgång till egen ekonomi.             |  W  |Mycket Låg|Ej påbörjad| Ej testad |
+|22  |Applikationen ska ha ett forum.                           |  W  |Mycket Låg|Ej påbörjad| Ej testad |
+|23  |Applikationen ska ha ett seriesystem.                     |  W  |Mycket Låg|Ej påbörjad| Ej testad |
