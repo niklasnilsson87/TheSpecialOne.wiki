@@ -4,13 +4,14 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 
 | Krav           |ID   |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
-|Projektkrav     | --  |Handledarmöte                        |EJ Påbörjad|60                     |                      |
-|Funktionell Krav| S.16|Applikationen ska använda sig utav en spelmotor|Ej Påbörjad| 500         |                      |
-|Funktionell Krav| --  |CSS och gränssnitts koll             |Ej Påbörjad|180                    |                      |
-|Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|Ej Påbörjad|220     |                      |
-|Projektkrav     | --  |Säkerheten i applikationen           |Ej Påbörjad|60                     |                      |
-|Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|140                    |                      |
-|Projektkrav     | --  |Arbete med dokumentation             |Ej Påbörjad|40                     |                      |
+|Projektkrav     | --  |Handledarmöte                        |Klar       |60                     |         60           |
+|Funktionell Krav| S.16|Applikationen ska använda sig utav en spelmotor|Klart| 500               |         508          |
+|Funktionell Krav| M.4 |Användaren ska få poäng om man vinner mot motståndaren|Klart| 120        |         178          |
+|Funktionell Krav| --  |CSS och gränssnitts koll             |Klart      |180                    |         168          |
+|Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|_Påbörjad_|120      |         40           |
+|Projektkrav     | --  |Säkerheten i applikationen           |Klart      |60                     |         58           |
+|Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|120                    |                      |
+|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |                      |
 |                ||                                     |**Summa**  |**1200/ 20 timmar**         |                      |
-|                ||                                     |Tid får föregående iteration |     |**1329/ 22.09 timmar**|
-|                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**      |
+|                ||                                     |Tid får föregående iteration |     |**1329/ 22.09 timmar**     |
+|                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**          |
