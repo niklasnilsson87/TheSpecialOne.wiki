@@ -4,7 +4,7 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 
 | Krav           |ID   |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
-|Projektkrav     | --  |Handledarmöte                        |Klar       |60                     |         60           |
+|Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |         60           |
 |Funktionell Krav| S.16|Applikationen ska använda sig utav en spelmotor|Klart| 500               |         508          |
 |Funktionell Krav| M.4 |Användaren ska få poäng om man vinner mot motståndaren|Klart| 120        |         178          |
 |Funktionell Krav| --  |CSS och gränssnitts koll             |Klart      |180                    |         168          |
