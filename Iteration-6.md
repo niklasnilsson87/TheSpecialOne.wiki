@@ -11,7 +11,7 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 |Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|_Påbörjad_|120      |         106          |
 |Projektkrav     | --  |Säkerheten i applikationen           |Klart      |60                     |         58           |
 |Projektkrav     | --  |Påbörja tester på klient-sidan       |Klart      |120                    |         197          |
-|Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         31           |
+|Projektkrav     | --  |Arbete med dokumentation             |Klart      |40                     |         31           |
 |                ||                                     |**Summa**  |**1200/ 20 timmar**         |**1289/ 21.46 timmar**|
 |                ||                                     |Tid får föregående iteration |     |**1329/ 22.09 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**          |
