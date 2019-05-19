@@ -8,10 +8,10 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 |Funktionell Krav| S.16|Applikationen ska använda sig utav en spelmotor|Klart| 500               |         508          |
 |Funktionell Krav| M.4 |Användaren ska få poäng om man vinner mot motståndaren|Klart| 120        |         178          |
 |Funktionell Krav| --  |CSS och gränssnitts koll             |Klart      |180                    |         168          |
-|Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|_Påbörjad_|120      |         40           |
+|Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|_Påbörjad_|120      |         106          |
 |Projektkrav     | --  |Säkerheten i applikationen           |Klart      |60                     |         58           |
-|Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|120                    |                      |
+|Projektkrav     | --  |Påbörja tester på klient-sidan       |Klart      |120                    |         197          |
 |Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         14           |
-|                ||                                     |**Summa**  |**1200/ 20 timmar**         |                      |
+|                ||                                     |**Summa**  |**1200/ 20 timmar**         |**1289/ 21.29 timmar**|
 |                ||                                     |Tid får föregående iteration |     |**1329/ 22.09 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**103.52 Timmar**          |
