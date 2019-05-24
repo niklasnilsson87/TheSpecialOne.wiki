@@ -33,6 +33,8 @@ Systemet fungerar bra och skickar felmeddelanden som den ska till klienten. Vali
 
 ## Enhetstestning på servern 24/5 -19
 
+* Alla berörda testfall från testrapporten.
+
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testing24-5.PNG "Test24/5")
 
 ### Förbättringspunkter
