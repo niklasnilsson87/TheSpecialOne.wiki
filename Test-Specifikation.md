@@ -1,17 +1,16 @@
 ## Test Plan
 
 ### Info
-* Automatiska enhetstester för att testa funktionaliteten i funktionerna jag använder mig utav.
-* Manuella tester där jag kommer att skriva testfall kontra det förväntade utfallet.
+* Automatiska enhetstester för att testa serverdelen.
+* Manuella tester där jag kommer att skriva testfall kontra det förväntade utfallet på klientsidan.
 * Användartester där jag kommer att låta en annan person testköra min applikation där jag sitter bredvid och antecknar synpunkter, vad använder tycker om gränssnittet och vad som kan gå fel i applikationen.
 
 ### Verktyg
-* Supertest - används för anrop
+* Supertest - Används för anrop
 * Mocha - Ramverk för testning
-* Chai - exekvering av tester
-* Sinon.js - Mock för testning
+* Chai - Exekvering av tester
 
-## Testfall som kommer att testas med enhetstester
+## Testfall som kommer att testas med enhetstester mot servern
 
 ### 1. Testfall Autentisering
 1.1 **Testfall M.1 Registrering**
@@ -30,22 +29,33 @@
    * Testa om response skickar felmeddelande "Invalid credentials" om lösenordet inte matchar med det i DB.
    * Testa om response skickar objekt tillbaka med id, namn, email och lagnamn till klienten.
 
-1.3 **Testfall M.1 Logout**
-   * Testa så att inloggningen försvinner.
 ***
-### 2. Testfall Tillgång till lag
-2.1 **Testfall M.2 Laget**
-   * Testa ifall laget är knutet till användaren.
-   * Testa ifall laget skickas som json.
-   * Testa ifall genereringen av spelare fungerar.
+### 2 Testfall mot server api/players
+2.1 **Testfall M.2 Server api/players**
+   * Testa om response status är 200 om spelarna kan hämtas.
+   * Testa ifall response är en array av spelare.
+   * Testa ifall response skickar tomt objekt ifall spelare inte finns.
 ***
-### 3. Testfall Laget sparas i MongoAtlas
-3.1 Testfall M.7 Databaslagring
-   * Testa om data sparas i MongoAtlas.
-   * Testa om data kan hämtas från MongoAtlas
+### 3. Testfall mot server api/comment/
+3.1 **Testfall C.17 Server api/comment/**
+   * Testa om response är 200 om kommentarer kan hämtas.
+   * Testa om response returnerar en array av kommentarer till användaren.
+   * Testa om response är ett tomt objekt om det inte finns några kommentarer att hämta.
+   * Testa om response skickar felmeddelande "Did you forget to write something?" om inte användaren har skrivit in någon kommentar. 
 ***
+### 4. Testfall mot server api/edit
+4.1 **Testfall M.3 Server api/edit**
+   * Testa om response status är 200.
+   * Testa ifall response är en array av användare från databasen.
+   * Testa ifall response skickar tomt objekt ifall inga användare finns.  
+
+4.2 **Testfall M.12 edit manager**
+   * Testar ifall response updaterar managerns profil och sparar i databasen.
+
+
+
 ## Testfall som kommer att testas med manuella tester
-De manuella testerna kommer att fokusera på användargränssnittet, navigeringen och privata routes.
+De manuella testerna kommer att fokusera på användargränssnittet, navigeringen och privata routes på klientdelen.
 
 ### 1. Testfall Registrering M.1  
 
