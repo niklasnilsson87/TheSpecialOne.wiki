@@ -2,7 +2,7 @@
 
 ### Info
 * Automatiska enhetstester för att testa serverdelen.
-* Manuella tester där jag kommer att skriva testfall kontra det förväntade utfallet på klientsidan.
+* Manuella tester där jag kommer att skriva testfall kontra det förväntade utfallet på klientdelen.
 * Användartester där jag kommer att låta en annan person testköra min applikation där jag sitter bredvid och antecknar synpunkter, vad använder tycker om gränssnittet och vad som kan gå fel i applikationen.
 
 ### Verktyg
