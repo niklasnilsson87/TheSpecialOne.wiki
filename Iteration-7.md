@@ -12,6 +12,6 @@ Veckan har gått bra i den mån jag fick fart på matchmotorn. Lite trögt i bö
 |Projektkrav     | --  |Skriva manuella tester till klient-sidan|_Påbörjad_|120                  |        90            |
 |Projektkrav     | --  |Skriva tester till server-sidan      |Klart      |100                    |        180           |
 |Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |        30            |
-|                ||                                     |**Summa**       |**1200/ 20 timmar**   |**1210/ 20.40 timmar** |
+|                ||                                     |**Summa**       |**1200/ 20 timmar**   |**1230/ 20.40 timmar** |
 |                ||                                     |Tid får föregående iteration |     |**1289/ 21.46 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**125.38 Timmar**          |
