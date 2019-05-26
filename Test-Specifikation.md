@@ -52,12 +52,12 @@
 4.2 **Testfall M.12 edit manager**
    * Testar ifall response updaterar managerns profil och sparar i databasen.
 
-
+***
 
 ## Testfall som kommer att testas med manuella tester
 De manuella testerna kommer att fokusera på användargränssnittet, navigeringen och privata routes på klientdelen.
 
-### 1. Testfall Registrering M.1  
+### 1.1 Testfall Registrering M.1  
 
 Förutsättning: Användaren är inte registrerad på sidan. 
 
@@ -74,7 +74,7 @@ Förutsättning: Användaren är inte registrerad på sidan.
 * Systemet validerar inputfälten och skapar en ny användaren och nytt lag
 * Systemet omdirigerar användaren till landningssidan för inlogg
 ***
-### 2. Testfall Inlogg M.1
+### 2.1 Testfall Inlogg M.1
 
 Förutsättning: Användaren är registrerad på sidan med användarnamn: nikke@gmail.com, lösenord: 123456
 
@@ -87,3 +87,17 @@ Förutsättning: Användaren är registrerad på sidan med användarnamn: nikke@
 * Systemet visar landningssidan där man kan välja att logga in eller registrera
 * Systemet validerar inloggningsuppgifterna
 * Systemet hittar uppgifterna och omdirigerar till startsidan för laget
+***
+### 3.1 Testfall Egna spelare M.2
+
+Förutsättning: Användaren är registrerad på sidan med användarnamn: nikke@gmail.com, lösenord: 123456 och har loggat in.
+
+**Test steg**
+* Startar när användaren har loggat in på sidan.
+* Användaren klickar på "players" uppe i navigeringsmenyn.
+
+**Förväntat**
+* Systemet visar home sidan för användaren.
+* Systemet hämtar de 14 spelare från databasen som är knutet till användaren.
+* Klienten visar varje spelare som ett kort med namn, ålder, födelsedag, land, lag och listar de attributer som spelaren har.
+***
