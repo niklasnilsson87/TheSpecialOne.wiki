@@ -16,6 +16,7 @@
 * [Iteration 5](wiki/Iteration-5)
 * [Iteration 6](wiki/Iteration-6)
 * [Iteration 7](wiki/Iteration-7)
+* [Iteration 8](wiki/Iteration-8)
 
 # Testning
 
