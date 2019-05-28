@@ -80,7 +80,7 @@
 * Andra spelaren ska ha "Aggression" som ett attribut
 * Första spelarens namn ska vara Ivan Logan
 * Andra spelarens namn ska vara Landon Falsini
-
+***
 ### 8. Testfall Manager sida
 8.1 **Testfall Manager Sida, Krav S.12, C.16**
 * Ska navigera till Manager sidan
