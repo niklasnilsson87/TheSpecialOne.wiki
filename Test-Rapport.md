@@ -33,7 +33,7 @@ Systemet fungerar bra och skickar felmeddelanden som den ska till klienten. Vali
 
 ## Enhetstestning på servern 24/5 -19
 
-* Alla berörda testfall från testrapporten.
+* Alla berörda testfall från testrapporten på serversidan.
 
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/testing24-5.PNG "Test24/5")
 
@@ -44,3 +44,16 @@ Systemet fungerar bra och skickar felmeddelanden som den ska till klienten. Vali
 
 ## Analys
 Testningen fungerar bra förutom att jag inte kan få bort användarna och kommentarerna i databasen efter varje testning. Annars svarar den som jag vill med felmeddelanden upp till klienten. Har även knutit alla till kravspecifikationen med id från denna.
+
+## Testning på klienten 28/5 -19
+
+* Alla berörda testfall från testrapporten på klientsidan.
+
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/klientTesting27-5.PNG "Test28/5")
+
+### Förbättringspunkter
+
+* -
+
+## Analys
+Testningen går ut på att en webdriver navigerar sig igenom mina sidor och utför olika uppgifter som är kopplade till kraven i kravspecifikationen. Detta är ett bra sätt att veta om mina routes fungerar som de ska och att man kan göra kommentarer mm.
