@@ -61,7 +61,7 @@
 * Ska ha 2st navlänkar
 * Navlink 1 ska vara Login
 * Navlink 2 ska vara Register
-
+***
 ### 6. Testfall Login
 6.1 **Testfall Login Användare, Krav M.2**
 * Ska logga in användare Kalle Karlsson
@@ -72,7 +72,7 @@
 * Navlink 4 ska vara Matches
 * Navlink 5 ska vara Training
 * Ska finnas en logout knapp i navigeringsmenyn.
-
+***
 ### 7. Testfall Spelar sida
 7.1 **Testfall Player Sida, Krav M.3**
 * Navigera till Player sidan
@@ -87,14 +87,14 @@
 * Ska finnas ett manager kort med Kalle Karlsson som rubrik
 * Ska ha en knapp "Edit profile"
 * Posta en kommentar "Selenium Webdriver" till Kalles kommentarer
-
+***
 ### 9. Testfall Träning sida
 9.1 **Testfall Träning Sida, Krav S.11**
 * Ska navigera till Training sida
 * Ska visa användarens "training points"
 * Ska visa en lista med spelare
 * Ska visa en lista med spelare där den första spelarens namn är Ivan Logan
-
+***
 ### 10. Testfall Matches sida
 10.1 **Testfall Matches Sida**
 * Ska navigera till Matches sida
