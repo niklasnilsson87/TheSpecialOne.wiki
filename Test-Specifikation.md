@@ -10,7 +10,7 @@
 * Mocha - Ramverk för testning
 * Chai - Exekvering av tester
 
-## Testfall som kommer att testas med enhetstester mot servern
+## Testfall enhetstester mot servern
 
 ### 1. Testfall Autentisering
 1.1 **Testfall Registrering, Krav M.1**
@@ -54,7 +54,7 @@
 
 ***
 
-## Testfall som kommer att testas med enhetstester mot Klienten med webdriver
+## Testfall enhetstester mot Klienten med webdriver
 ### 5. Testfall Landnings sida
 5.1 **Testfall Landningsida, Krav M.1**  
 * Ska navigera till www.thespecialone.se
