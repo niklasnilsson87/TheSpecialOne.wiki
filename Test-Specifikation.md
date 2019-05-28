@@ -102,37 +102,3 @@
 * Ska visa en lista med lag där det första lagnamnet är "Janglers IF"
 * Ska visa en lista med lag där det första användarnamnet är "Niklas Nilsson"
 
-## Testfall som kommer att testas med manuella tester
-De manuella testerna kommer att fokusera på användargränssnittet, navigeringen och privata routes på klientdelen.
-
-### 1.1 Testfall Registrering M.1  
-
-Förutsättning: Användaren är inte registrerad på sidan. 
-
-**Test steg**
-* Startar när man hamnar på landningssidan
-* Användaren klickar på knappen registrera
-* Användaren skriver in sina uppgifter i varje fält
-* Användaren klickar på knappen submit team
-
-**Förväntat**
-* Systemet visar landningssidan där man kan välja att logga in eller registrera
-* Systemet omdirigerar användaren till en registreringssida
-* Systemet visar registrerings sidan med inputfält som måste fyllas i
-* Systemet validerar inputfälten och skapar en ny användaren och nytt lag
-* Systemet omdirigerar användaren till landningssidan för inlogg
-***
-### 2.1 Testfall Inlogg M.1
-
-Förutsättning: Användaren är registrerad på sidan med användarnamn: nikke@gmail.com, lösenord: 123456
-
-**Test steg**
-* Startar när användaren startar applikationen
-* Användaren skriver in "nikke@gmail.com" i användarnamn och "123456" i lösenords fälten
-* Användaren klickar på login knappen
-
-**Förväntat**
-* Systemet visar landningssidan där man kan välja att logga in eller registrera
-* Systemet validerar inloggningsuppgifterna
-* Systemet hittar uppgifterna och omdirigerar till startsidan för laget
-***
