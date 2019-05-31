@@ -4,15 +4,15 @@ Veckan började väldigt snårigt med svårigheter med att lägga upp applikatio
 
 | Krav           |ID   |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
-|Projektkrav     | --  |Handledarmöte                        |Ej Påbörjad|60                     |                      |
-|Funktionell krav| M.1 |Sätta upp välkomstsidan med bild och text|Ej Påbörjad|180                |                      |
-|Funktionell krav| M.6 |Få applikationen att fungera som en PWA|Ej Påbörjad|260                  |                      |
+|Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |       60             |
+|Funktionell krav| M.1 |Sätta upp välkomstsidan med bild och text|Klart  |180                    |       346            |
+|Funktionell krav| M.6 |Få applikationen att fungera som en PWA|Ej Påbörjad|260                  |       180            |
 |Funktionell krav| S.15|Lägga till fler events till matchmotorn|Ej Påbörjad|40                   |                      |
-|Projektkrav     | --  |Skriva tester på klient-sidan        |Ej Påbörjad|280                    |                      |
-|Projektkrav     | --  |Se till så testningen fungerar på serversidan|Ej Påbörjad|140            |                      |
-|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |                      |
+|Projektkrav     | --  |Skriva tester på klient-sidan        |Ej Påbörjad|280                    |        432           |
+|Projektkrav     | --  |Se till så testningen fungerar på serversidan|Ej Påbörjad|140            |        374           |
+|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |        123           |
 |Projektkrav     | --  |Arbete med dokumentation             |Ej Påbörjad|40                     |                      |
-|                ||                                     |**Summa**       |**1200/ 20 timmar**    |                      |
+|                ||                                     |**Summa**       |**1200/ 20 timmar**    |**1515/25.15 timmar** |
 |                ||                                     |Tid får föregående iteration |     |**1230/ 20.40 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**146.18 Timmar**          |
 
