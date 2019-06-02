@@ -7,16 +7,16 @@ Veckan började väldigt snårigt med svårigheter med att lägga upp applikatio
 |Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |       60             |
 |Funktionell krav| M.1 |Sätta upp välkomstsidan med bild och text|Klart  |180                    |       346            |
 |Funktionell krav| M.6 |Få applikationen att fungera som en PWA|Ej Påbörjad|260                  |       180            |
-|Funktionell krav| S.15|Lägga till fler events till matchmotorn|Ej Påbörjad|40                   |                      |
-|Projektkrav     | --  |Skriva tester på klient-sidan        |Ej Påbörjad|280                    |        432           |
-|Projektkrav     | --  |Se till så testningen fungerar på serversidan|Ej Påbörjad|140            |        374           |
-|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |        123           |
+|Funktionell krav| S.15|Lägga till fler events till matchmotorn|Ej Påbörjad|40                   |       60             |
+|Projektkrav     | --  |Skriva tester på klient-sidan        |Ej Påbörjad|280                    |       432            |
+|Projektkrav     | --  |Se till så test tar bort användare på serversidan|Ej Påbörjad|140        |       374            |
+|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |       243            |
 |Projektkrav     | --  |Arbete med dokumentation             |Ej Påbörjad|40                     |                      |
 |                ||                                     |**Summa**       |**1200/ 20 timmar**    |**1515/25.15 timmar** |
 |                ||                                     |Tid får föregående iteration |     |**1230/ 20.40 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**146.18 Timmar**          |
 
 ### Lista på Buggar från testning
-*
-*
-*
+* ~~Matchklocka ska visa "sekunder"~~
+* ~~Vid match slut, visa vem som vann~~
+* ~~Testningen som skapar användare ska automatiskt ta bort användare och spelare~~
