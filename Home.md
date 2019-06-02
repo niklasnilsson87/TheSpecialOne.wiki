@@ -27,5 +27,5 @@
 # Applikationen
 
 * [Källkod](#)
-* Körbar applikation [thespecialone.se](https://www.thespecialone.se){:target="_blank"}
+* Körbar applikation <a href="https://www.thespecialone.com/" target="_blank">thespecialone.se</a>
 * [Demonstrationsfilm](#)
