@@ -10,9 +10,9 @@ Veckan började väldigt snårigt med svårigheter med att lägga upp applikatio
 |Funktionell krav| S.15|Lägga till fler events till matchmotorn|Ej Påbörjad|40                   |       60             |
 |Projektkrav     | --  |Skriva tester på klient-sidan        |Ej Påbörjad|280                    |       432            |
 |Projektkrav     | --  |Se till så test tar bort användare på serversidan|Ej Påbörjad|140        |       374            |
-|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |       243            |
+|Projektkrav     | --  |Ta hand om buggar från testning      |Ej Påbörjad|200                    |       263            |
 |Projektkrav     | --  |Arbete med dokumentation             |Ej Påbörjad|40                     |                      |
-|                ||                                     |**Summa**       |**1200/ 20 timmar**    |**1515/25.15 timmar** |
+|                ||                                     |**Summa**       |**1200/ 20 timmar**    |**1715/28.35 timmar** |
 |                ||                                     |Tid får föregående iteration |     |**1230/ 20.40 timmar**     |
 |                ||                                     |**Total tid Projekt**        |     |**146.18 Timmar**          |
 
