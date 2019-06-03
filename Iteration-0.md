@@ -1,5 +1,8 @@
 ### Tidsrapportering
 
+### Analys av föregående iteration
+Det har varit mycket studerande av tekniker och framförallt när det gäller React och Redux så har det sprungit iväg en del tid. Men detta känner jag kommer gynna mig i framtiden när det gäller implementationen. Strukturera upp wikin och skriva visionen tog lite för lång tid också men nu när jag har själva skalet så kommer förhoppningsvis detta också att gå snabbare i fortsatta iterationer.
+
 | Krav       |  Uppgift          | Status   | Skattad tid (min)    | Verklig tid (min)    |
 |:-----------|:------------------|--------- |:--------------------:|:--------------------:|
 |Projektkrav |Färdigställa vision|Klart     |40                    | 20                   |
@@ -12,9 +15,3 @@
 |            |                   |Tid får föregående iteration |   |**5.40 timmar**       |
 |            |                   |**Total tid Projekt**        |   |**16.30 timmar**      |
 
-***
-
-### Analys av föregående iteration
-Det har varit mycket studerande av tekniker och framförallt när det gäller React och Redux så har det sprungit iväg en del tid. Men detta känner jag kommer gynna mig i framtiden när det gäller implementationen. Strukturera upp wikin och skriva visionen tog lite för lång tid också men nu när jag har själva skalet så kommer förhoppningsvis detta också att gå snabbare i fortsatta iterationer.
-
-***
