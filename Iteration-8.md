@@ -6,10 +6,10 @@ Veckan började väldigt snårigt med svårigheter med att lägga upp applikatio
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |       60             |
 |Funktionell krav| M.1 |Sätta upp välkomstsidan med bild och text|Klart  |180                    |       346            |
-|Funktionell krav| M.6 |Få applikationen att fungera som en PWA|Klart    |260                    |       180            |
-|Funktionell krav| S.15|Lägga till fler events till matchmotorn|Klart    |40                     |       60             |
-|Projektkrav     | --  |Skriva tester på klient-sidan        |Klart      |280                    |       432            |
-|Projektkrav     | --  |Se till så test tar bort användare på serversidan|Klart|140              |       374            |
+|Funktionell krav| M.9 |Få applikationen att fungera som en PWA|Klart    |260                    |       180            |
+|Funktionell krav| S.16|Lägga till fler events till matchmotorn|Klart    |40                     |       60             |
+|Projektkrav     | --  |Skriva tester på klient-sidan med selenium Webdriver|Klart|280           |       432            |
+|Projektkrav     | --  |Se till så test tar bort användare som skapas av tester på serversidan|Klart|140|374            |
 |Projektkrav     | --  |Ta hand om buggar från testning      |Klart      |200                    |       263            |
 |Projektkrav     | --  |Arbete med dokumentation             |Klart      |40                     |       20             |
 |                ||                                     |**Summa**       |**1200/ 20 timmar**    |**1735/28.55 timmar** |
