@@ -5,12 +5,12 @@ Jag blev klar med det mesta i föregående iteration som däremot kan utvecklas 
 |:---------------|---|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     |-- |Handledarmöte                        |Klart      |60                     |       53             |
 |Funktionell Krav|-- |Nav sidor för registrering och inlogg|Klart      |120                    |       175            |
-|Funktionell Krav|M.1|Få registrering att fungera          |Klart      |180                    |       396            |
-|Funktionell Krav|M.1|Säkerheten i applikationen           |Ej Påbörjad|180                    |       --             |
-|Funktionell Krav|M.1|~~Autentisering i form av session~~  |Ej Påbörjad|180                    |       --             |
-|Funktionell Krav|M.7|Skapa spelare med mongoose Schema    |Klar       |120                    |       58             |
+|Funktionell Krav|M.4|Få registrering att fungera          |Klart      |180                    |       396            |
+|Funktionell Krav|M.4|Säkerheten i applikationen           |Ej Påbörjad|180                    |       --             |
+|Funktionell Krav|M.4|~~Autentisering i form av session~~  |Ej Påbörjad|180                    |       --             |
+|Funktionell Krav|M.8|Skapa spelare med mongoose Schema    |Klar       |120                    |       58             |
 |Projektkrav     |-- |Testplan, skriva fler manuella tester|_Påbörjad_ |80                     |       20             |
-|Projektkrav     |-- |implementera automatiska tester      |Klart      |200                    |       141            |
+|Projektkrav     |-- |implementera automatiska tester mot servern|Klart 200                    |       141            |
 |Projektkrav     |-- |Arbete med dokumentation             |_Påbörjad_ |120                    |       91             |
 |                ||                                     |**Summa**  |**1240 / 20.40 timmar**|**934 /15.34 Timmar** |
 |                ||                                     |Tid får föregående iteration |     |**695/ 11.35 Timmar** |
