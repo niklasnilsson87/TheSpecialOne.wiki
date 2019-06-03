@@ -6,8 +6,8 @@ Veckan har varit ganska frustrerande när man stöter på problem som händer oc
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |         60           |
 |Funktionell Krav| S.16|Applikationen ska använda sig utav en spelmotor|Klart| 500               |         508          |
-|Funktionell Krav| M.4 |Användaren ska få poäng om man vinner mot motståndaren|Klart| 120        |         178          |
-|Funktionell Krav| --  |CSS och gränssnitts koll             |Klart      |180                    |         168          |
+|Funktionell Krav| M.6 |Användaren ska få poäng om man vinner mot motståndaren|Klart| 120        |         178          |
+|Funktionell Krav| M.2 |CSS och gränssnitts koll på samtliga sidor|Klart  |180                    |         168          |
 |Projektkrav     | --  |Se över hur man ska sätta applikationen i produktion|_Påbörjad_|120      |         106          |
 |Projektkrav     | --  |Säkerheten i applikationen           |Klart      |60                     |         58           |
 |Projektkrav     | --  |Påbörja tester på klient-sidan       |Klart      |120                    |         197          |
