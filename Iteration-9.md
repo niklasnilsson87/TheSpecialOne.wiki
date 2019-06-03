@@ -6,7 +6,7 @@ Veckan började
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Funktionell krav| M.11|Redovisa spelade matcher på Matches-sidan|Klart  |220                    |       270            |
 |Projektkrav     | --  |Kontrollera testning på seversidan och klientsidan|Ej påbörjad|280       |                      |
-|Projektkrav     | --  |Gå igenom alla filer och rensa upp skräpkod och console logs|Ej påbörjad|120|                   |
+|Projektkrav     | --  |Gå igenom alla filer och rensa upp skräpkod och console logs|Klart|120   |    68             |
 |Projektkrav     | --  |Börja med användar-testning          |Ej påbörjad|120                    |                      |
 |Projektkrav     | --  |Dokumentera feedback från användar-testningen|Ej påbörjad|200            |                      |
 |Projektkrav     | --  |Dokumentera slutgiltiga test-rapporten|Ej påbörjad|120                   |                      |
