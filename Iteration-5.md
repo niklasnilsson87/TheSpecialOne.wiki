@@ -5,10 +5,10 @@ Veckan har gått väldigt bra och applikationen börjar kännas på gång. Det m
 | Krav           |ID   |  Uppgift                            | Status    | Skattad tid (min)     | Verklig tid (min)    |
 |:---------------|-----|:------------------------------------|-----------|:---------------------:|:--------------------:|
 |Projektkrav     | --  |Handledarmöte                        |Klart      |60                     |        60            |
-|Funktionell Krav| S.10|Träna spelarnas egenskaper           |Klart      |340                    |        671           |
-|Funktionell Krav| S.11|Användaren ska ha en egen profilsida |Klart      |200                    |        240           |
-|Funktionell Krav| C.16|Användaren ska kunna skicka meddelande till andra användare|Klart|180|            144           |
-|Funktionell Krav| C.16|Användaren ska bara kunna spela match en gång på visst antal timmar|Klart|120|    151          |
+|Funktionell Krav| S.12|Träna spelarnas egenskaper           |Klart      |340                    |        671           |
+|Funktionell Krav| S.13|Användaren ska ha en egen profilsida |Klart      |200                    |        240           |
+|Funktionell Krav| C.17|Användaren ska kunna skicka meddelande till andra användare|Klart|180|            144           |
+|Funktionell Krav| M.6 |Användaren ska bara kunna spela match en gång på visst antal timmar|Klart|120|    151          |
 |Projektkrav     | --  |Säkerheten i applikationen           |Klart      |180                    |        63            |
 |Projektkrav     | --  |Påbörja tester på klient-sidan       |Ej Påbörjad|140                    |        -             |
 |Projektkrav     | --  |Arbete med dokumentation             |_Påbörjad_ |40                     |         20           |
