@@ -1,3 +1,65 @@
+## Användartestning
+person 1
+
+#### Användare 2 använder sig av dator
+
+* Har du använt någon liknande applikation innan?
+   * Ja men det var många år sedan
+
+* I så fall vilken?
+   * Kommer inte ihåg vad den hette. Det var ett Facebook spel.
+
+* Vilken webbläsare använde du dig av?
+   * Chrome
+
+* Var det tydligt vad appen handlade om?
+   * Ja det tycker jag
+
+* Var det lätt att hitta?
+   * Ja
+
+* Var det något speciellt med gränssnittet du reagerade på?
+   * Nej inget speciellt
+   * Vid 0 poäng så är knappen på träningssidan fortfarande grön.
+
+* Önskemål om användning?
+   * Logiskt och bra
+
+* Hittade du eventuella fel?
+   * Träning-sida användaren klickar på plustecknet sedan klickar på en annan minustecken. låser allt tar bort send 
+     knappen kan låsas upp via plustecken.
+***
+
+#### Användare 3 använder sig av dator
+
+* Har du använt någon liknande applikation innan?
+   * Nej
+
+* I så fall vilken?
+   * -
+
+* Vilken webbläsare använde du dig av?
+   * Firefox
+
+* Var det tydligt vad appen handlade om?
+   * Ja det tycker jag
+
+* Var det lätt att hitta?
+   * Ja
+
+* Var det något speciellt med gränssnittet du reagerade på?
+   * Placeholder på change description måste man ta bort. Kan upplevas störande.
+   * Man kan skriva sin description hur långt som helst.
+
+* Önskemål om användning?
+   * Nej
+
+* Hittade du eventuella fel?
+   * Man kan skicka en tom kommentar.
+   * CSS blir inte cashat i offline
+   * Träning sida. Uppdaterar spelare och byter spelar innan man skickar så dras det poäng som försvinner.
+   * Träning sida. Trycker på plus knappen trycker på minus på en annan så försvinner send knappen.
+
 ## Enhetstestning på servern 18/4 -19
 
 * Testfall 1.2 M.1 Login
