@@ -2,7 +2,7 @@
 
 * Alla berörda testfall från testrapporten på serversidan och klientsidan.
 
-![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG"Test Login")
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG "Test Login")
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG"Test Login")
 
 ## Användartestning 6/5 -19
