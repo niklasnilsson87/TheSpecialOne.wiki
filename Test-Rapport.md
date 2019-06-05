@@ -1,64 +1,60 @@
 ## Användartestning
-person 1
-
-#### Användare 2 använder sig av dator
 
 * Har du använt någon liknande applikation innan?
-   * Ja men det var många år sedan
+   * **Användare 1**: Ja men det var många år sedan
+   * **Användare 2**: Nej
+   * **Användare 3**: Nej
 
 * I så fall vilken?
-   * Kommer inte ihåg vad den hette. Det var ett Facebook spel.
+   * **Användare 1**: Kommer inte ihåg vad den hette. Det var ett Facebook spel.
+   * **Användare 2**: -
+   * **Användare 3**: -
 
 * Vilken webbläsare använde du dig av?
-   * Chrome
+   * **Användare 1**: Chrome
+   * **Användare 2**: Firefox
+   * **Användare 3**: Chrome för android
+
+* Använde du dator eller mobil?
+   * **Användare 1**: Dator
+   * **Användare 2**: Dator
+   * **Användare 3**: Mobil
+
+* Om mobil används, får du frågan om att installera appen?
+   * **Användare 1**: -
+   * **Användare 2**: -
+   * **Användare 3**: Nej, jag besökte dock sajten i inkognito men eftersom jag redan avfärdat meddelandet i normal vy så dyker det inte upp igen (uppskattat!)
 
 * Var det tydligt vad appen handlade om?
-   * Ja det tycker jag
+   * **Användare 1**: Ja det tycker jag
+   * **Användare 2**: Ja
+   * **Användare 3**: Ja
 
 * Var det lätt att hitta?
-   * Ja
+   * **Användare 1**: Ja
+   * **Användare 2**: Ja
+   * **Användare 3**: Ja
 
 * Var det något speciellt med gränssnittet du reagerade på?
-   * Nej inget speciellt
-   * Vid 0 poäng så är knappen på träningssidan fortfarande grön.
+   * **Användare 1**: Vid 0 träningspoäng så är knappen på träningssidan fortfarande grön.
+   * **Användare 2**: Placeholder på "Change Description" måste man ta bort. Kan upplevas störande, Man kan skriva sin Description hur långt som helst.
+   * **Användare 3**: Good looking fade på startsidan. Enkel navigering, tydligt med kort-liknande rutor när jag loggat in.
 
 * Önskemål om användning?
-   * Logiskt och bra
+   * **Användare 1**: Logiskt och bra
+   * **Användare 2**: Inget speciellt
+   * **Användare 2**: Inget speciellt
 
 * Hittade du eventuella fel?
-   * Träning-sida användaren klickar på plustecknet sedan klickar på en annan minustecken. låser allt tar bort send 
-     knappen kan låsas upp via plustecken.
+   * **Användare 1**: Träning-sida användaren klickar på plustecknet sedan klickar på en annan minustecken. låser allt tar 
+       bort skicka knappen kan låsas upp via plustecken.
+   * **Användare 2**: Man kan skicka en tom kommentar.  
+CSS blir inte cashat i offline vid en hot reload.  
+Träning sida. Uppdaterar spelare och byter spelar innan man skickar så dras det poäng som försvinner.  
+Träning sida. Trycker på plus knappen trycker på minus på en annan så försvinner send knappen.
+   * **Användare 3**: Lite svårt att navigera i mobilmenyn om man inte har bra precision. Fick inget meddelande om att mina skills har "skickats" efter att jag uppgraderade en spelare. Fick felmeddelande när jag tittade på tidigare matcher på sidan Matches.
+
 ***
-
-#### Användare 3 använder sig av dator
-
-* Har du använt någon liknande applikation innan?
-   * Nej
-
-* I så fall vilken?
-   * -
-
-* Vilken webbläsare använde du dig av?
-   * Firefox
-
-* Var det tydligt vad appen handlade om?
-   * Ja det tycker jag
-
-* Var det lätt att hitta?
-   * Ja
-
-* Var det något speciellt med gränssnittet du reagerade på?
-   * Placeholder på change description måste man ta bort. Kan upplevas störande.
-   * Man kan skriva sin description hur långt som helst.
-
-* Önskemål om användning?
-   * Nej
-
-* Hittade du eventuella fel?
-   * Man kan skicka en tom kommentar.
-   * CSS blir inte cashat i offline
-   * Träning sida. Uppdaterar spelare och byter spelar innan man skickar så dras det poäng som försvinner.
-   * Träning sida. Trycker på plus knappen trycker på minus på en annan så försvinner send knappen.
 
 ## Enhetstestning på servern 18/4 -19
 
