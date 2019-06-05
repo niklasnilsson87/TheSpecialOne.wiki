@@ -2,7 +2,7 @@
 
 ### Info
 * Automatiska enhetstester för att testa serverdelen och klientdelen.
-* Användartester där jag kommer att låta en annan person testköra min applikation där jag sitter bredvid och antecknar synpunkter, vad använder tycker om gränssnittet och vad som kan gå fel i applikationen.
+* Användartester där jag kommer att låta några personer testköra min applikation och även skicka med ett formulär med frågor som de ska besvara.
 
 ### Verktyg
 * Supertest - Används för anrop
@@ -101,4 +101,19 @@
 * Ska visa en lista med lag
 * Ska visa en lista med lag där det första lagnamnet är "Janglers IF"
 * Ska visa en lista med lag där det första användarnamnet är "Niklas Nilsson"
+
+## Användartester
+
+Formulär att skicka med till testgruppen.
+
+* Används dator eller mobil enhet?
+* Om mobil används, får du frågan om att installera appen?
+* Har du använt någon liknande applikation innan?
+* I så fall vilken?
+* Vilken webbläsare använde du dig av?
+* Var det tydligt vad appen handlade om?
+* Var det lätt att hitta?
+* Var det något speciellt med gränssnittet du reagerade på?
+* Önskemål om användning?
+* Hittade du eventuella fel?
 
