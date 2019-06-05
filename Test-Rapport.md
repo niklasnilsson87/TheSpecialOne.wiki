@@ -3,7 +3,7 @@
 * Alla berörda testfall från testrapporten på serversidan och klientsidan.
 
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG "Test Login")
-![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG"Test Login")
+![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/klientTesting5-6.PNG "Test Login")
 
 ## Användartestning 6/5 -19
 
@@ -118,7 +118,7 @@ Testningen fungerar bra förutom att jag inte kan få bort användarna och komme
 
 ### Förbättringspunkter
 
-* -
+* Inget speciellt att anmärka
 
 ## Analys
 Testningen går ut på att en webdriver navigerar sig igenom mina sidor och utför olika uppgifter som är kopplade till kraven i kravspecifikationen. Detta är ett bra sätt att veta om mina routes fungerar som de ska och att man kan göra kommentarer mm.
