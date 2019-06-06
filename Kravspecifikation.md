@@ -12,33 +12,33 @@ Prioritetsskala : Mycket låg, Låg, Medel, Hög
 
 | ID |  Beskrivning                                             | Typ | Prioritet| status    | Test      |
 |:--:|:---------------------------------------------------------|:---:|:---------|:----------|:---------:|
-|1   |Användaren bli mottagen på startsidan med bild och välkomsttext|  M |Låg   |Ej påbörjad| Ej testad |
-|2   |Applikationen ska ha en Home, Manager, Player, Matches och Training sida|M  |   Hög  |Ej påbörjad| Ej testad |
-|3  |Användaren ska kunna navigera mellan olika sidor via en navigerigsmeny|  M  |   Hög    |Ej påbörjad| Ej testad |
-|4   |Användaren ska kunna registrera sig och logga in/ut.      |  M  |   Hög    |Ej påbörjad| Ej testad |
-|5   |Användaren ska få tillgång till sitt eget lag med spelare under Players-sidan.|M|Hög    |Ej påbörjad| Ej testad |
-|6   |Användarens lag ska kunna spela matcher mot andra lag på Matches-sidan.|  M  |  Hög|Ej påbörjad| Ej testad |
-|7   |Användaren ska få poäng om man vinner / spelar lika mot motståndaren.|  M  |   Hög    |Ej påbörjad| Ej testad |
-|8   |Spelarna i lagen ska vara unika genererade personas       |  M  |   medel  |Ej påbörjad| Ej testad |
-|9   |Applikationen ska vara en Progressive Webb App.           |  M  |   Låg    |Ej påbörjad| Ej testad |
-|10   |Applikationen ska kunna spara ditt lag i en databas       |  M  |   Hög    |Ej påbörjad| Ej testad |
-|11   |Applikationen ska visa spelade matcher på Matches-sidan   |  M  |  Medel   |Ej påbörjad| Ej testad |
+|1   |Användaren bli mottagen på startsidan med bild och välkomsttext|  M |Låg   |Klart   | [Klient-test / Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|2   |Applikationen ska ha en Home, Manager, Player, Matches och Training sida|M  |   Hög  |Klart   | [Klient-test / Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|3  |Användaren ska kunna navigera mellan olika sidor via en navigerigsmeny|  M  |   Hög    |Klart   | [Klient-test / Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|4   |Användaren ska kunna registrera sig och logga in/ut.      |  M  |   Hög    |Klart | [Klient-test / Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation)|
+|5   |Användaren ska få tillgång till sitt eget lag med spelare under Players-sidan.|M|Hög    |Klart   | [Klient-test / Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|6   |Användarens lag ska kunna spela matcher mot andra lag på Matches-sidan.|  M  |  Hög |Klart   | [Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|7   |Användaren ska få poäng om man vinner / spelar lika mot motståndaren.|  M  |   Hög    |Klart   | [Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|8   |Spelarna i lagen ska vara unika genererade personas       |  M  |   Medel  |Klart   | [Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|9   |Applikationen ska vara en Progressive Webb App.           |  M  |   Låg    |Klart   | [Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|10   |Applikationen ska kunna spara ditt lag i en databas       |  M  |   Hög    |Klart   | [Klient-test / Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|11   |Applikationen ska visa spelade matcher på Matches-sidan   |  M  |  Medel   |Klart   | [Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
 
 ## Should
 
 | ID |  Beskrivning                                             | Typ | Prioritet| status    | Test      |
 |:--:|:---------------------------------------------------------|:---:|:--------:|:----------|:---------:|
-|12  |Användaren ska kunna träna sina spelares egenskaper på Training-sidan|  S  |Hög        |Ej påbörjad|Ej testad |
-|13  |Applikationens Manager-sida ska innehålla info som är redigerbar för användaren|S|Hög   |Ej påbörjad| Ej testad |
+|12  |Användaren ska kunna träna sina spelares egenskaper på Training-sidan|  S  |Hög        |Klart   |[Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
+|13  |Applikationens Manager-sida ska innehålla info som är redigerbar för användaren|S|Hög   |Klart   | [Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
 |14  |Spelarna ska ha en unik genererad avatar.                 |  S  |    låg   |Ej påbörjad| Ej testad |
 |15  |Applikationen ska generera en tabell efter poängsystem.   |  S  |    Låg   |Ej påbörjad| Ej testad |
-|16  |Applikationen ska använda sig utav en spelmotor.          |  S  |Mycket Låg|Ej påbörjad| Ej testad |
+|16  |Applikationen ska använda sig utav en spelmotor.          |  S  |Mycket Låg|Klart   | [Användartest](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation)|
 
 ## Could
 
 | ID |  Beskrivning                                               | Typ | Prioritet| status    | Test      |
 |:--:|:-----------------------------------------------------------|:---:|:---------|:----------|:---------:|
-|17  |Användaren ska kunna skicka meddelande till andra användare på Manager-sidan.|  C|Låg    |Ej påbörjad| Ej testad |
+|17  |Användaren ska kunna skicka meddelande till andra användare på Manager-sidan.|  C|Låg    |Klart   | [Klient-test / Användartest / Server-test](https://github.com/1dv430/nn222ia-project/wiki/Test-Specifikation) |
 |18  |Användaren ska kunna ställa upp sina spelare på en spelplan.|  C  |Mycket Låg|Ej påbörjad| Ej testad |
 |19  |Applikationen ska ha en Leaderbords-sida som listar vem som har flest poäng.|C|Mycket Låg|Ej påbörjad|Ej testad|
 
