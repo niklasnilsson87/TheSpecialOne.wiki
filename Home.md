@@ -1,5 +1,5 @@
 
-* [Post Mortem - Slutrapport](#)
+* [Post Mortem - Slutrapport](wiki/Post-Mortem)
 * [Projekt Vision](wiki/Projekt-Vision)
 * [Kravspecifikation](wiki/Kravspecifikation)
 * [Projekt Plan](#)
