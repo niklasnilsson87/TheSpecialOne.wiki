@@ -25,23 +25,31 @@ Syftet med projektet är ett fotbollsspel där användaren blir manager för ett
 Användaren skaffar en konto genom att registrera sig så man kan logga in och ut.  
 Väl inloggad till applikationen kan managern:
 
-### Projekt bilder
+#### Home Sida
+Managern blir mottagen utav en Home sida där spelet förklaras och där det finns snabblänkar för att ta sig till de olika sidorna  
 
-![Manager sida](https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Manager-sida.PNG =100x20)
+<img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Home-sida.PNG" alt="home" width="650"/>
 
-**Manager Sida**
-* Besöka sin egna manager sida.
-* Redigera denna med favoritlag, favoritspelare och beskrivning av laget.
-* Skriva egna meddelanden till sin sida.
-* Se meddelande som skickats av andra managers.
+#### Manager Sida 
+Besöka sin egna manager sida där användaren kan redigera sin profil, skriva egna meddelanden och se meddelanden från andra managers.  
 
-**Players Sida**
-* Få en överblick av managers egna spelare
+<img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Manager-sida.PNG" alt="manager" width="650"/>
 
-**Matches Sida**
-* Besöka andra användares sida.
-* Skriva meddelanden till andra användare.
-* Spela match mot andra managers lag för att tjäna poäng.
+
+#### Players Sida
+Managern kan få en överblick av sina egna spelare  
+
+<img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Players-sida.PNG" alt="players" width="650"/>
+
+#### Matches Sida
+Managern kan spela match mot andra managers lag för att tjäna poäng. Besöka de andra lagens sidor för att se information och skriva meddelanden. Samt se matchrapporter.  
+
+<img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Matches-sida.PNG" alt="matches" width="450"/><img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Match-rapport.PNG" alt="report" width="450"/>
+
+#### Training Sida
+Managern kan träna sina spelares individuella egenskaper från de poäng man har skaffat sig genom att vinna matcher.
+
+<img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Training-sida.PNG" alt="training" width="650"/>
 
 Applikationen är en [Progressive web application](https://developers.google.com/web/progressive-web-apps/) som innebär att användaren kan surfa in på webbplatsen som vanligt men om man använder mobiltelefon så får man även frågan om att installera applikationen som en mobil app.
 
