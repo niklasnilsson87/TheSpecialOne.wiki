@@ -21,9 +21,13 @@ Rapporten beskriver webbapplikationen [The Special One](https://www.thespecialon
 ### Inledning och Bakgrund
 
 #### Syfte
-Syftet med projektet "The Special One" är ett fotbollsspel där användaren blir manager för ett fotbollslag där målet är att vinna matcher och tjäna manager-poäng för att träna sina spelare till framgång.  
+Syftet med projektet är ett fotbollsspel där användaren blir manager för ett fotbollslag där målet är att vinna matcher och tjäna manager-poäng för att träna sina spelare till framgång.  
 Användaren skaffar en konto genom att registrera sig så man kan logga in och ut.  
 Väl inloggad till applikationen kan managern:
+
+### Projekt bilder
+
+![Manager sida](https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Manager-sida.PNG =100x20)
 
 **Manager Sida**
 * Besöka sin egna manager sida.
