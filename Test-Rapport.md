@@ -7,7 +7,7 @@
 
 ## Användartestning 6/5 -19
 
-Användarna är Män i åldrar 22 till 45 år. En del med fotbollsintresse medans andra inte.
+Användarna är män i åldrar 22 till 45 år. En del med fotbollsintresse medans andra inte.
 
 * Använde du dator eller mobil?
    * **Användare 1**: Dator
