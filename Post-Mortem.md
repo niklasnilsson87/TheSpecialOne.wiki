@@ -21,7 +21,7 @@ Rapporten beskriver webbapplikationen [The Special One](https://www.thespecialon
 ### Inledning och Bakgrund
 
 #### Syfte
-Syftet med projektet är ett fotbollsspel där användaren blir manager för ett fotbollslag där målet är att vinna matcher och tjäna manager-poäng för att träna sina spelare till framgång.  
+Syftet med projektet är ett fotbollsspel där användaren blir manager för ett fotbollslag och har som mål att vinna matcher och tjäna manager-poäng för att träna sina spelare till framgång.  
 Användaren skaffar en konto genom att registrera sig så man kan logga in och ut.  
 Väl inloggad till applikationen kan managern:
 
