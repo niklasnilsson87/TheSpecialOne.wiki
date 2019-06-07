@@ -21,10 +21,10 @@ Rapporten beskriver webbapplikationen [The Special One](https://www.thespecialon
 ### Inledning och Bakgrund
 
 #### Syfte / Mål
-Syftet med projektet är att sätta ihop de delar som författaren har lärt sig under sitt första år som webbprogrammerare. Plus att han har fått lära sig fler tekniker genom ramverket [React](https://reactjs.org/) för att bygga en [Single Page Application](https://flaviocopes.com/single-page-application/).
+Syftet med projektet är att sätta ihop de delar som författaren har lärt sig under sitt första år som webbprogrammerare. Plus att författaren har fått lära sig fler tekniker genom ramverket [React](https://reactjs.org/) för att bygga en [Single Page Application](https://flaviocopes.com/single-page-application/).
 
 Målet med Applikationen är ett fotbollsspel där användaren blir manager för ett fotbollslag och har som mål att vinna matcher och tjäna manager-poäng för att träna sina spelare till framgång.  
-Användaren skaffar en konto genom att registrera sig så man kan logga in och ut.  
+Användaren skaffar en konto genom att registrera sig så användaren kan logga in och ut.  
 Väl inloggad till applikationen kan managern:
 
 #### Home Sida
@@ -54,7 +54,7 @@ Managern kan träna sina spelares individuella egenskaper från de poäng man ha
 <img src="https://github.com/1dv430/nn222ia-project/blob/master/document/post-mortem-bilder/Training-sida.PNG" alt="training" width="650"/>  
 
 
-Applikationen är både en [Single Page Application](https://flaviocopes.com/single-page-application/) och en [Progressive web application](https://developers.google.com/web/progressive-web-apps/) som innebär att användaren kan surfa in på webbplatsen som vanligt men om man använder mobiltelefon så får man även frågan om att installera applikationen som en mobil app.
+Applikationen är både en [Single Page Application](https://flaviocopes.com/single-page-application/) och en [Progressive web application](https://developers.google.com/web/progressive-web-apps/) som innebär att användaren kan surfa in på webbplatsen som vanligt men om man använder en android mobiltelefon så får man även frågan om att installera applikationen som en mobil app.
 
 ### Arbetssätt
 Projektet använder sig av SCRUM som arbetssätt genom att under en 10-veckors period använt sig av följande
@@ -117,7 +117,10 @@ Jag var nog lite stressad i början på projektet och inte riktigt fick till vad
 Läromässigt har jag lärt mig att jag ska planera bättre och tänkta igenom ett stort projekt och bryta ner det i ännu mindre delar och inte bara ta allt för givet.
 
 ### Sammanfattning
+Sammanfattningsvis så har jag klarat av nästan alla mina krav jag har på applikationen. Jag var väldigt orolig någonstans i mitten av projektet att jag hade tagit på mig för mycket nytt i och med hela full-stack applikationen och att jag ville lägga upp den live med ett domän-namn. Men jag är väldigt glad att jag lyckades göra allt som jag ville även om det skriker i fingrarna på att implementera fler features.
 
+
+### Framtiden?
 Jag har knappt hunnit stanna upp och tänkt på hur mycket jag har faktiskt lärt mig på bara några månader. Jag började från noll och inte förrän jag fick responsen tillbaka från användartestningen av mina vänner och bekanta som undrade om det verkligen var jag som hade gjort denna applikation som verkade så proffsig som lyset gick upp för mig.
 
 Jag är väldigt stolt över det jag har åstadkommit under detta projekt och även detta år även om det säkerligen går att både skriva bättre kod och dokumentation så är jag väldigt nöjd med det jag har gjort.  
@@ -131,7 +134,6 @@ Jag lämnar in denna applikation som har otroligt mycket potential om vad man ka
 
 En användare sa till och med att han skulle vilja köpa mer manager-poäng för att träna spelare snabbare och skippa väntetiden mellan matcherna som nu är 4 timmar.
 
-### Framtiden?
 Jag tar definitivt med mig React att jobba med och även själva MERN-stack modellen. Att jobba med [full-stack](https://skillcrush.com/2017/02/27/front-end-back-end-full-stack/) har lärt mig otroligt mycket om många delar inom webbutveckling och suget på att fortsätta med detta.
 
 Det jag vill utveckla mer med mig själv är som jag skrev i de negativa erfarenheterna är att bli bättre på att dokumentera och tänka igenom mer noggrant vad/hur/när jag ska göra det jag ska göra.
