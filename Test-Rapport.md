@@ -119,7 +119,7 @@ Träning sida. Trycker på plus knappen trycker på minus på en annan så förs
 
 ***
 
-## Enhetstestning på servern 18/4 -19
+## Enhetstestning på servern 18/5 -19
 
 * Testfall 1.2 M.1 Login
 
