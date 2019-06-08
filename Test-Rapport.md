@@ -1,11 +1,11 @@
-## Enhetstestning på servern 18/4 -19
+## Enhetstestning på servern 7/6 -19
 
 * Alla berörda testfall från testrapporten på serversidan och klientsidan.
 
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/serverTesting6-5.PNG "Test Login")
 ![alt-text](https://github.com/1dv430/nn222ia-project/blob/master/document/testImg/klientTesting5-6.PNG "Test Login")
 
-## Användartestning 6/5 -19
+## Användartestning 6/6 -19
 
 Användarna är män i åldrar 22 till 45 år. En del med fotbollsintresse medans andra inte.
 
