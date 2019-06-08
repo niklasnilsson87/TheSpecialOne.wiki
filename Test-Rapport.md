@@ -88,7 +88,7 @@ Användarna är män i åldrar 22 till 45 år. En del med fotbollsintresse medan
    * **Användare 4**: Det skulle vara roligt om man kunde sända ut scouter för x antal poäng för att värva nya spelare, vi vill alla hitta den nya Messi.
    * **Användare 5**: Skulle vilka se vilken position spelarna har på träningen så man vet vad man ska öka.
    * **Användare 6**: Matchpauser.
-   * **Användare 7**: Att kunna ändra lösenord.
+   * **Användare 7**: Att kunna ändra lösenord och kunna köpa mer poäng.
 
 * Hittade du eventuella fel?
    * **Användare 1**: Träning-sida användaren klickar på plustecknet sedan klickar på en annan minustecken. låser allt tar 
